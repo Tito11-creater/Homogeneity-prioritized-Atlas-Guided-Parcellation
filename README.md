@@ -1,8 +1,8 @@
 ![IAGP framework](./figure1.png)
 
-# Improved-Atlas-Guided-Parcellation
+# Homogeneity-prioritized-Atlas-Guided-Parcellation
 
-Welcome to the IAGP package; a companion to our article "An improved atlas-guided parcellation framework for generating individualized functionally homogeneous brain atlas".
+Welcome to the HAGP package; a companion to our article "Homogeneity-prioritized atlas-guided parcellation for individualized brain atlases".
 
 Paper link: XXX
 
